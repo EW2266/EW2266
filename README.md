@@ -21,7 +21,6 @@ Most of my work lives in private repos. Here's what's in them:
 - **Computer vision.** License-plate detection and OCR with YOLOv8, benchmarks of vision-language and OCR models, and geometric wall extraction from vector PDF floor plans (no ML needed).
 - **Company workspace platform.** My biggest build: an all-in-one internal platform for projects, tasks, workload planning, meetings and a sales-leads pipeline. Its stack is NestJS, Prisma and PostgreSQL, with a Next.js frontend, Redis sessions, realtime updates and push notifications. A self-hosted transcription service (faster-whisper, speaker diarization, Cantonese support) turns meeting recordings into AI-captured tasks. I designed it as a modular monorepo, so feature packages plug into a single shared app shell, and it all ships with Docker.
 - **Full-stack apps.** Agentic chat assistants built with Next.js, React 19 and the AI SDK. Digital-twin and BIM 3D viewers, IoT sensor dashboards, and backends in Go, Java/Spring and Python on PostgreSQL and Docker.
-- **Quant research and paper trading.** Paper Trader is an Android and desktop app (Python and React) that tests textbook strategies honestly before paper-trading the survivors. A strategy is approved only if it passes walk-forward out-of-sample testing, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Each trade ticket is sized with a GARCH(1,1) stop, a Monte Carlo rehearsal, quarter-Kelly and a VaR check. The Android engine is a JavaScript port of the Python engine, and a test suite runs both on the same prices to confirm they agree.
 - **Mobile.** Native Android apps: an expense tracker in Kotlin, and a Java location-sharing app that pairs devices and shows them on a 3D globe rendered with OpenGL ES 3.0, with Google Maps and OpenStreetMap views.
 - **Games.** A rhythm-action roguelike I'm building in Unity 6 (C#, custom shaders), with earlier prototypes in UE5 and a JS canvas engine. I also run modded Minecraft servers.
 
@@ -54,6 +53,8 @@ Most of my work lives in private repos. Here's what's in them:
 </p>
 
 ### Featured
+
+**[Paper Trader](https://github.com/EW2266/tradingapp)**: an Android and desktop app for researching trading strategies honestly and paper-trading only the ones that survive. Strategies must pass walk-forward out-of-sample tests, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Tickets are sized with GARCH(1,1) stops, Monte Carlo rehearsal, quarter-Kelly and VaR limits. Built with Python (FastAPI, pandas, SciPy), React, Capacitor and GitHub Actions CI, and parity tests keep the JavaScript port of the engine in step with the Python one.
 
 **[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a fully automated parking-gate system. A YOLOv8 detector finds license plates, OCR reads them, and a database logs entry and exit, so no tickets or manual registration are needed.
 
