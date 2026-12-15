@@ -54,7 +54,7 @@ Most of my work lives in private repos. Here's what's in them:
 
 ### Featured
 
-**[Paper Trader](https://github.com/EW2266/tradingapp)**: an Android and desktop app for researching trading strategies honestly and paper-trading only the ones that survive. Strategies must pass walk-forward out-of-sample tests, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Tickets are sized with GARCH(1,1) stops, Monte Carlo rehearsal, quarter-Kelly and VaR limits. Built with Python (FastAPI, pandas, SciPy), React, Capacitor and GitHub Actions CI, and parity tests keep the JavaScript port of the engine in step with the Python one.
+**[Paper Trader](https://github.com/EW2266/tradingapp)**: an Android and desktop app for researching trading strategies honestly and paper-trading only the ones that survive. Strategies must pass walk-forward out-of-sample tests, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Tickets are sized with GARCH(1,1) stops, Monte Carlo rehearsal, quarter-Kelly and VaR limits. Built with Python (FastAPI, pandas, SciPy), React, Capacitor and GitHub Actions CI, and parity tests keep the JavaScript port of the engine in step with the Python one. The core research methods are adapted from [mit-trader-skill](https://github.com/Allencake/mit-trader-skill) by Allencake (MIT License); I extended them and built the apps around them.
 
 **[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a fully automated parking-gate system. A YOLOv8 detector finds license plates, OCR reads them, and a database logs entry and exit, so no tickets or manual registration are needed.
 
