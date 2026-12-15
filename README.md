@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Eric</h1>
-<p align="center"><b>Full-stack & AI engineer</b>: I build LLM pipelines, computer-vision tools, web apps and games.</p>
+<p align="center"><b>Full-stack & AI engineer</b>: I build LLM pipelines, computer-vision tools, quant research tools, web apps and games.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -34,11 +34,15 @@ Most of my work lives in private repos. Here's what's in them:
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <br/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
@@ -48,6 +52,7 @@ Most of my work lives in private repos. Here's what's in them:
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
@@ -56,7 +61,7 @@ Most of my work lives in private repos. Here's what's in them:
 
 **[Paper Trader](https://github.com/EW2266/tradingapp)**: an Android and desktop app for researching trading strategies honestly and paper-trading only the ones that survive. Strategies must pass walk-forward out-of-sample tests, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Tickets are sized with GARCH(1,1) stops, Monte Carlo rehearsal, quarter-Kelly and VaR limits. Built with Python (FastAPI, pandas, SciPy), React, Capacitor and GitHub Actions CI, and parity tests keep the JavaScript port of the engine in step with the Python one. The core research methods are adapted from [mit-trader-skill](https://github.com/Allencake/mit-trader-skill) by Allencake (MIT License); I extended them and built the apps around them.
 
-**[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a fully automated parking-gate system. A YOLOv8 detector finds license plates, OCR reads them, and a database logs entry and exit, so no tickets or manual registration are needed.
+**[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a parking-gate prototype that reads license plates automatically, so drivers would need no tickets or manual registration. A YOLOv8 detector I trained finds the plate, and EasyOCR reads the characters. I also tried an OpenCV Haar-cascade detector, and started generating synthetic plate-font images to train Tesseract.
 
 ### Activity
 
