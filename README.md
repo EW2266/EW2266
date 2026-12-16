@@ -12,7 +12,7 @@ Most of my work lives in private repos. Here's what's in them:
 - **Company workspace platform.** My biggest build: an all-in-one internal platform for projects, tasks, workload planning, meetings and a sales-leads pipeline. Its stack is NestJS, Prisma and PostgreSQL, with a Next.js frontend, Redis sessions, realtime updates and push notifications. A self-hosted transcription service (faster-whisper, speaker diarization, Cantonese support) turns meeting recordings into AI-captured tasks. I designed it as a modular monorepo, so feature packages plug into a single shared app shell, and it all ships with Docker.
 - **Full-stack apps.** Agentic chat assistants built with Next.js, React 19 and the AI SDK. Digital-twin and BIM 3D viewers, IoT sensor dashboards, and backends in Go, Java/Spring and Python on PostgreSQL and Docker.
 - **Mobile.** Native Android apps: an expense tracker in Kotlin, and a Java location-sharing app that pairs devices and shows them on a 3D globe rendered with OpenGL ES 3.0, with Google Maps and OpenStreetMap views.
-- **Games.** A rhythm-action roguelike I'm building in Unity 6 (C#, custom shaders), with earlier prototypes in UE5 and a JS canvas engine. I also run modded Minecraft servers.
+- **Games.** [Call of Rythulhu](https://ew2266.github.io/call-of-rythulhu-playtest/), a rhythm-action roguelike. Its browser playtest runs on my own JS canvas engine, and the full game is in development in Unity 6 (C#, custom shaders), after earlier prototypes in UE5. I also run modded Minecraft servers.
 
 ### Toolbox
 
@@ -57,9 +57,22 @@ Most of my work lives in private repos. Here's what's in them:
 
 ### Featured
 
+<h3 align="center">🎵 Call of Rythulhu: play the free browser playtest</h3>
+
+<p align="center">
+  <a href="https://ew2266.github.io/call-of-rythulhu-playtest/"><img src="https://img.shields.io/badge/%E2%96%B6_Play_in_your_browser-8B0000?style=for-the-badge" alt="Play in your browser" /></a>
+  <a href="https://github.com/EW2266/call-of-rythulhu-playtest"><img src="https://img.shields.io/badge/Repo_%26_feedback-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repo and feedback" /></a>
+</p>
+
+**[Call of Rythulhu](https://github.com/EW2266/call-of-rythulhu-playtest)** is a rhythm-action roguelike staged as a cardboard puppet show. You fight in time with the music, and attacks on the beat hit harder, with the downbeat hitting hardest. You descend through two stages, each ending in a boss fight, while a sanity meter drains: the lower it falls, the less you can trust what you see and hear. You can upload your own music, and the game detects each track's tempo. It also has a Museum of weapons, items and a bestiary, plus English and Chinese text and accessibility settings for flashing and madness effects. It needs no install: open it in a desktop browser (Chrome or Edge) and play with mouse and keyboard. This build is a playtest snapshot, and development continues in Unity, so **[bug reports and feedback](https://github.com/EW2266/call-of-rythulhu-playtest/issues) will shape the full game.**
+
+---
+
 **[Paper Trader](https://github.com/EW2266/tradingapp)**: an Android and desktop app for researching trading strategies honestly and paper-trading only the ones that survive. Strategies must pass walk-forward out-of-sample tests, a permutation "luck test" with Benjamini-Hochberg correction and deflated Sharpe, and a cost test. Tickets are sized with GARCH(1,1) stops, Monte Carlo rehearsal, quarter-Kelly and VaR limits. Built with Python (FastAPI, pandas, SciPy), React, Capacitor and GitHub Actions CI, and parity tests keep the JavaScript port of the engine in step with the Python one. The core research methods are adapted from [mit-trader-skill](https://github.com/Allencake/mit-trader-skill) by Allencake (MIT License); I extended them and built the apps around them.
 
 **[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a parking-gate system that reads license plates automatically, so drivers need no tickets or manual registration. A YOLOv8 detector I trained finds the plate, a plate-specific OCR model reads it on the CPU, and each car's entry and exit is logged to any SQL database (SQLite, PostgreSQL, MySQL) through SQLAlchemy. Along the way I compared it against an OpenCV Haar-cascade detector, EasyOCR, and an attempt to train Tesseract on a synthetic plate font.
+
+**Also pinned:** [ImageDetectionRhythmGame](https://github.com/SeanKSaki/ImageDetectionRhythmGame), a team rhythm game you control with your hands, by switching between an open palm and a closed fist in front of the camera. [DeepShit](https://github.com/EW2266/DeepShit), a hotkey script that rewrites in-game chat messages through a locally hosted DeepSeek model in LM Studio. [CSE_111_Project_F_22](https://github.com/SeanKSaki/CSE_111_Project_F_22), a team database of CPUs on the market, built as a CSE 111 class project.
 
 ### Activity
 
