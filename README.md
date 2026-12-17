@@ -29,7 +29,9 @@
 
 **[Plate-Rec-Summer-Project](https://github.com/EW2266/Plate-Rec-Summer-Project)**: a parking-gate system that reads license plates automatically, so drivers need no tickets or manual registration. A YOLOv8 detector I trained finds the plate, a plate-specific OCR model reads it on the CPU, and each car's entry and exit is logged to any SQL database (SQLite, PostgreSQL, MySQL) through SQLAlchemy. Along the way I compared it against an OpenCV Haar-cascade detector, EasyOCR, and an attempt to train Tesseract on a synthetic plate font.
 
-**Also pinned:** [ImageDetectionRhythmGame](https://github.com/SeanKSaki/ImageDetectionRhythmGame), a team rhythm game you control with your hands, by switching between an open palm and a closed fist in front of the camera. [DeepShit](https://github.com/EW2266/DeepShit), a hotkey script that rewrites in-game chat messages through a locally hosted DeepSeek model in LM Studio. [CSE_111_Project_F_22](https://github.com/SeanKSaki/CSE_111_Project_F_22), a team database of CPUs on the market, built as a CSE 111 class project.
+**Also pinned:** [DeepShit](https://github.com/EW2266/DeepShit), a hotkey script that rewrites in-game chat messages through a locally hosted DeepSeek model in LM Studio.
+
+**Team projects:** [ImageDetectionRhythmGame](https://github.com/SeanKSaki/ImageDetectionRhythmGame), a rhythm game you control with your hands, by switching between an open palm and a closed fist in front of the camera. [CSE_111_Project_F_22](https://github.com/SeanKSaki/CSE_111_Project_F_22), a database of CPUs on the market, built as a CSE 111 class project.
 
 ### Experience
 
